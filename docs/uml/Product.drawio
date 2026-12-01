@@ -1,6 +1,6 @@
 <mxfile host="Electron" scale="1" border="0">
   <diagram name="Page-1" id="gH0VQ3BEgOyFERbG8EFA">
-    <mxGraphModel dx="732" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+    <mxGraphModel dx="1830" dy="1665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -104,6 +104,36 @@
           <mxGeometry height="30" width="230" y="120" as="geometry" />
         </mxCell>
         <mxCell id="bH5L2GquT6QlSZa35v3u-6" edge="1" parent="bH5L2GquT6QlSZa35v3u-3" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="85.99999999999999" as="sourcePoint" />
+            <mxPoint x="215" y="85.99999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Interface ProductRepository" vertex="1">
+          <mxGeometry height="200" width="240" x="520" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-2" parent="ZMWFCoCzPtbB0OKDle1T-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;span class=&quot;markedContent&quot; id=&quot;p67R_mc22&quot;&gt;&lt;span class=&quot;markedContent&quot; id=&quot;p73R_mc26&quot;&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*75.28px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*80.38px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*85.52px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace; transform: scaleX(0.99665);&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;applyDiscount(rate&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*177.31px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*182.45px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace; transform: scaleX(0.995081);&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;: double)&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*228.27px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*233.42px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;:&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*238.52px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*243.66px); top: calc(var(--scale-factor)*212.03px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace; transform: scaleX(0.993836);&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;void&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;markedContent&quot; id=&quot;p73R_mc27&quot;&gt;&lt;/span&gt;&lt;span class=&quot;markedContent&quot; id=&quot;p73R_mc28&quot;&gt;&lt;br role=&quot;presentation&quot;&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*75.28px); top: calc(var(--scale-factor)*222.28px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*80.38px); top: calc(var(--scale-factor)*222.28px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*85.52px); top: calc(var(--scale-factor)*222.28px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace; transform: scaleX(0.995232);&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;getDiscountedPrice() :&lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*197.55px); top: calc(var(--scale-factor)*222.28px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace;&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt; &lt;/span&gt;&lt;span style=&quot;left: calc(var(--scale-factor)*202.69px); top: calc(var(--scale-factor)*222.28px); font-size: calc(var(--scale-factor)*8.50px); font-family: Lucida Console, monospace; transform: scaleX(0.996189);&quot; role=&quot;presentation&quot; dir=&quot;ltr&quot;&gt;double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="230" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-3" edge="1" parent="ZMWFCoCzPtbB0OKDle1T-1" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="85.99999999999999" as="sourcePoint" />
+            <mxPoint x="215" y="85.99999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-4" parent="ZMWFCoCzPtbB0OKDle1T-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="+findAll(): List&amp;lt;Product&amp;gt;&lt;div&gt;+ findByid(id : Long) : Optional&amp;lt;Product&amp;gt;&lt;/div&gt;&lt;div&gt;+ save(product : Product) : Product&lt;/div&gt;&lt;div&gt;+ delete(id : Long) : void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-10" edge="1" parent="1" source="ZMWFCoCzPtbB0OKDle1T-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;endArrow=block;endFill=0;" target="ZMWFCoCzPtbB0OKDle1T-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-6" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" value="InMemoryProductRepository" vertex="1">
+          <mxGeometry height="200" width="215" x="860" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-7" parent="ZMWFCoCzPtbB0OKDle1T-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;span class=&quot;markedContent&quot; id=&quot;p67R_mc12&quot;&gt;&lt;font face=&quot;monospace&quot;&gt;- store : Map&amp;lt;long, Product&amp;gt;&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span class=&quot;markedContent&quot;&gt;&lt;font face=&quot;monospace&quot;&gt;- nextId : Long&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZMWFCoCzPtbB0OKDle1T-9" edge="1" parent="ZMWFCoCzPtbB0OKDle1T-6" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint y="85.99999999999999" as="sourcePoint" />
             <mxPoint x="215" y="85.99999999999999" as="targetPoint" />

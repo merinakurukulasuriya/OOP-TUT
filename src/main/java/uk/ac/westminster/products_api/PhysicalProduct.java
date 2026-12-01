@@ -8,7 +8,7 @@ public class PhysicalProduct extends Product implements Discountable{
 
     public PhysicalProduct(){}
 
-    PhysicalProduct(Long id,String name, double price, double weightKg, String dimensions){
+    public PhysicalProduct(Long id,String name, double price, double weightKg, String dimensions){
         super(id,name,price);
         this.weightKg = weightKg;
         this.dimensions = dimensions;

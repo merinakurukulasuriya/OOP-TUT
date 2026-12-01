@@ -1,4 +1,4 @@
-package uk.ac.westminster.products_api;
+package Controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
