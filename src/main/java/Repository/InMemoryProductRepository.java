@@ -21,7 +21,7 @@ public class InMemoryProductRepository implements ProductRepository{
     @Override
     public Product save(Product product){
         if(product.getId() ==null){
-            products.setId(nextId++);
+            product.setId(nextId++);
         }
         store.put(product.getId(), product);
         return product;
