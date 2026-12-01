@@ -27,11 +27,19 @@ public class ProductService {
         return repository.save(product);
     }
 
+    public Product findById(Long id) {
+        return repository.findById(id)
+                .orElseThrow(() -> new ProductNotFoundException(id));
+    }
+
     public Optional<Product> getProductById(Long id) {
         return repository.findById(id);
     }
 
     public void deleteProduct(Long id) {
+        if (repository.findById(id).isEmpty()) {
+            throw new ProductNotFoundException(id);
+        }
         repository.delete(id);
     }
 
